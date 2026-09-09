@@ -97,7 +97,7 @@
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=2pt,parsep=0pt,topsep=3pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 %-------------------------------------------
@@ -134,7 +134,7 @@
         {\small Expected December 2028} \\
     \end{tabular*}
     
-    {\small \hspace{1em}$\bullet$ \ Cumulative GPA: \textbf{3.76} \;\textbar\; Dean's Scholar Honors Program}
+    {\small \hspace{1em}$\bullet$ \ Cumulative GPA: \textbf{3.77} \;\textbar\; Dean's Scholar Honors Program}
     
     \resumeSubHeadingListEnd
 
@@ -156,12 +156,17 @@ Linux Essentials
     \resumeSubheading
         {MITRE}{May 2026 -- Present}
         {Cloud, Network, and Digital Service Engineering Intern}{McLean, VA}
+        \par\vspace{3pt}
+        {\small\textit{Transitioned from summer internship to part-time employment (PTOC) during the academic year.}}
+        \vspace{-5pt}
         \resumeItemListStart
-        \resumeItem{Supported the development and testing of an \textbf{AI-enabled organizational assessment platform} designed to evaluate \textbf{AI maturity across 20 dimensions} to support \textbf{Army AI adoption planning} initiatives.}
-    
-        \resumeItem{Configured and debugged a \textbf{multi-container application stack} using \textbf{Docker}, \textbf{WSL}, \textbf{Git}, and \textbf{VS Code} to enable local development, testing, and demonstration workflows.}
-    
-        \resumeItem{Implemented \textbf{Okta authentication} and resolved \textbf{application integration issues}, contributing to a functional demonstration environment supporting \textbf{government stakeholder evaluations}.}
+        \resumeItem{Developed a \textbf{Python-based ETL prototype} to automate processing of data dictionaries for ingestion into a \textbf{data catalog}, replacing manual preparation steps.}
+
+        \resumeItem{Contributed to development and testing of a containerized \textbf{Retrieval-Augmented Generation (RAG)} application for organizational AI maturity assessment.}
+
+        \resumeItem{Configured and debugged a \textbf{multi-container application stack} using \textbf{Docker}, \textbf{WSL}, and \textbf{Git} to support local development, testing, and demonstrations.}
+
+        \resumeItem{Implemented \textbf{Okta authentication} and resolved application integration issues to support a functional demonstration environment for government stakeholders.}
     \resumeItemListEnd
       
 % -----------Multiple Positions Heading-----------
@@ -178,54 +183,47 @@ Linux Essentials
     {Air National Guard}{July 2023 -- Present}
     {Client Systems Technician / Systems Administrator}{McGuire Air Force Base, NJ}
     \resumeItemListStart
-    \resumeItem{Manage and secure IT systems across \textbf{classified and unclassified environments}, supporting operational availability for a mission-focused organization.}
+    \resumeItem{Administer and secure IT systems across \textbf{classified and unclassified environments}.}
 
     \resumeItem{Provide \textbf{Tier I/II service desk operations} across \textbf{100+ endpoints}, including baseline imaging, configuration enforcement, software deployment, and incident resolution.}
 
     \resumeItem{Administer \textbf{Identity \& Access Management (IAM)} functions, including \textbf{Active Directory provisioning}, permissions auditing, and \textbf{role-based access enforcement} in alignment with Wing cybersecurity directives.}
 
-    \resumeItem{Coordinate \textbf{physical infrastructure installation}, structured cabling, and endpoint connectivity, adhering to Wing communication standards and secure facility access requirements.}
+    \resumeItem{Cross-trained with network technicians during a two-week cyber operations squadron detail on system setup from the ground up, including installing \textbf{VMware ESXi} and configuring \textbf{pfSense} using a provided configuration file.}
   \resumeItemListEnd
 
   \resumeSubHeadingListEnd
-
-%-----------Leadership & Volunteer Experience-----------
-\section{Leadership \& Volunteer Experience}
-
-\resumeSubHeadingListStart
-
-\resumeSubheading
-  {Boy Scouts of America}{September 2016 -- March 2023}
-  {Senior Patrol Leader and Eagle Scout}{Secaucus, NJ}
-  \resumeItemListStart
-    \resumeItem{Earned the rank of \textbf{Eagle Scout} by coordinating a community food drive during quarantine, collecting over \textbf{300 pounds of donations} for local families in need.}
-  \resumeItemListEnd
-
-\resumeSubHeadingListEnd
 
 %-----------SKILLS-----------
 \section{Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-        \textbf{Cloud \& Containers}{: AWS, Docker} \\
-        \textbf{Networking}{: VLANs, ACLs, DHCP, DNS, Subnetting, Port Security, Static Routing} \\
+        \textbf{Cloud \& Containers}{: AWS, Docker, Docker Compose} \\
+        \textbf{Virtualization}{: VMware ESXi, Hyper-V} \\
+        \textbf{Networking}{: VLANs, ACLs, DHCP, DNS, Subnetting, Port Security, Static Routing, pfSense, Tailscale, SSH} \\
         \textbf{Identity \& Access Management}{: Active Directory, RBAC, Okta} \\
-        \textbf{Languages}{: Python, Java, C++, SQL, Bash, PowerShell} \\
-        \textbf{Endpoint Management}{: Imaging, Patch Deployment} \\
-        \textbf{Operating Systems}{: Windows, Linux} \\
+        \textbf{Languages \& Scripting}{: Python, Java, C++, SQL, Bash, PowerShell} \\
+        \textbf{Operating Systems}{: Windows, Linux, macOS} \\
         \textbf{Version Control}{: Git, GitLab}
     }}
 \end{itemize}
- 
+
 %-----------PROJECTS-----------
 \section{Projects}
 \resumeSubHeadingListStart
 \resumeProjectHeading
+    {\textbf{Virtualized Infrastructure Homelab} $|$ \emph{Hyper-V, Ubuntu Server, Docker, Tailscale}}{}
+    \resumeItemListStart
+        \resumeItem{Built an \textbf{Ubuntu Server} homelab on \textbf{Hyper-V}, configuring virtual networking, Docker Engine, and SSH key authentication for remote administration over Tailscale.}
+        \resumeItem{Deployed containerized \textbf{Pi-hole DNS filtering} with access restricted to Tailscale interfaces.}
+    \resumeItemListEnd
+
+\resumeProjectHeading
     {\textbf{Network Simulation Lab} $|$ \emph{Cisco Packet Tracer}}{}
     \resumeItemListStart
-        \resumeItem{Designed and configured \textbf{multi-router networks} with \textbf{VLANs}, \textbf{static routing}, \textbf{subnetting}, and \textbf{DNS/DHCP} configurations, simulating enterprise environments.}
+        \resumeItem{Designed and configured \textbf{multi-router networks} with VLANs, static routing, subnetting, and DNS/DHCP configurations, simulating enterprise environments.}
 
-        \resumeItem{Implemented \textbf{ACLs} and port security to manage \textbf{traffic flow} and strengthen \textbf{network security}.}
+        \resumeItem{Implemented \textbf{ACLs and port security} to manage traffic flow and strengthen network security.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
