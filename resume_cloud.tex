@@ -1,0 +1,217 @@
+%-------------------------
+% Resume in Latex
+% Author : Adrian Delos Santos
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\setlength{\footskip}{5pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=2pt,parsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape Adrian Marco Delos Santos} \\ \vspace{1pt}
+    \small NYC Metropolitan Area $|$ \href{mailto:delossantos.adrianmarco@gmail.com}{\underline{delossantos.adrianmarco@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/adrianm-delossantos}{\underline{linkedin.com/in/adrianm-delossantos}} $|$ (201) 879-4702
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+
+    \resumeSubHeadingListStart
+    
+    \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{New Jersey Institute of Technology} & Newark, NJ \\
+        {\small B.S. in Information Technology, Specialization in Network \& Information Security} &
+        {\small Expected May 2028} \\
+        {\small Minor in Computer Science} & \\
+        {\small Accelerated B.S./M.S. in IT Administration and Security (ITAS)} &
+        {\small Expected December 2028} \\
+    \end{tabular*}
+    
+    {\small \hspace{1em}$\bullet$ \ Cumulative GPA: \textbf{3.77} \;\textbar\; Dean's Scholar Honors Program}
+    
+    \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+
+{\small
+\textbf{Active TS/SCI Clearance} \textbar\
+\textbf{Cisco CCNA} \textbar\
+CompTIA Security+ \textbar\
+AWS Certified AI Practitioner \textbar\
+Linux Essentials
+}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+        {MITRE}{May 2026 -- Present}
+        {Cloud, Network, and Digital Service Engineering Intern}{McLean, VA}
+        \par\vspace{3pt}
+        {\small\textit{Summer Intern $\rightarrow$ Part-Time On-Call Employee (PTOC)}}
+        \vspace{-5pt}
+        \resumeItemListStart
+        \resumeItem{Developed a \textbf{Python-based ETL prototype} to automate processing of data dictionaries for ingestion into a \textbf{data catalog}, replacing manual preparation steps.}
+
+        \resumeItem{Developed and tested components of a containerized \textbf{Retrieval-Augmented Generation (RAG)} application for organizational AI maturity assessment across \textbf{6 pillars and 20 dimensions.}}
+
+        \resumeItem{Configured and debugged a \textbf{multi-container application stack} using \textbf{Docker}, \textbf{WSL}, and \textbf{Git}, implementing \textbf{Okta authentication} and resolving integration issues for government stakeholders.}
+    \resumeItemListEnd
+      
+    \resumeSubheading
+    {Air National Guard}{July 2023 -- Present}
+    {Client Systems Administrator}{McGuire Air Force Base, NJ}
+    \resumeItemListStart
+    \resumeItem{Administer and secure IT systems across \textbf{classified and unclassified environments}.}
+
+    \resumeItem{Provide \textbf{Tier I/II service desk operations} across \textbf{100+ endpoints}, including baseline imaging, configuration enforcement, software deployment, and incident resolution.}
+
+    \resumeItem{Administer \textbf{Identity \& Access Management (IAM)} functions, including \textbf{Active Directory provisioning}, permissions auditing, and \textbf{role-based access enforcement} in alignment with Wing cybersecurity directives.}
+
+    \resumeItem{Cross-trained with network technicians during a cyber operations squadron detail, deploying virtualized infrastructure using \textbf{VMware ESXi} and \textbf{pfSense}.}
+  \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Cloud \& Containers}{: AWS, Docker, Docker Compose} \\
+        \textbf{Virtualization \& Infrastructure}{: VMware ESXi, Hyper-V, pfSense} \\
+        \textbf{Networking}{: VLANs, ACLs, DHCP, DNS, Subnetting, Port Security, Static Routing, Tailscale, SSH} \\
+        \textbf{Identity \& Access Management}{: Active Directory, RBAC, Okta} \\
+        \textbf{Languages \& Scripting}{: Python, Java, C++, SQL, Bash, PowerShell} \\
+        \textbf{Operating Systems}{: Windows, Linux, macOS} \\
+        \textbf{Version Control}{: Git, GitHub, GitLab}
+    }}
+\end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+    {\textbf{Virtualized Infrastructure Homelab} $|$ \emph{Hyper-V, Ubuntu Server, Docker, Tailscale}}{}
+    \resumeItemListStart
+        \resumeItem{Built an \textbf{Ubuntu Server} homelab on \textbf{Hyper-V}, configuring virtual networking, Docker Engine, and SSH key authentication for remote administration over Tailscale.}
+
+        \resumeItem{Deployed containerized \textbf{Pi-hole} DNS filtering and a \textbf{Prometheus/Grafana monitoring stack} with Node Exporter and cAdvisor for host and container observability.}
+    \resumeItemListEnd
+
+\resumeProjectHeading
+    {\textbf{NJIT Course Availability Checker} $|$ \emph{Python, Docker, Docker Compose, Ubuntu}}{}
+    \resumeItemListStart
+        \resumeItem{Developed a \textbf{containerized Python application} that monitors NJIT course availability, tracks enrollment state, and detects \textbf{OPEN/CLOSED transitions} from live course data.}
+
+        \resumeItem{Containerized and deployed the application in a custom \textbf{Ubuntu 24.04 Docker container} with Docker Compose and configurable automated and on-demand checks.}
+
+        \resumeItem{Implemented \textbf{persistent state and logging} to retain course data and previous state when retrieval errors occur.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
